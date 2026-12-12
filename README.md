@@ -1,7 +1,7 @@
 # Backend-Indemin
 
-[![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logoColor=white&logo=python)](https://www.python.org)
-[![Flask](https://img.shields.io/badge/Flask-64748b?style=for-the-badge&logoColor=white&logo=flask)](https://flask.palletsprojects.com)
+[![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&labelColor=1e3a8a&logo=python&logoColor=white)](https://www.python.org)
+[![Flask](https://img.shields.io/badge/Flask-64748b?style=for-the-badge&labelColor=1e293b&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
 
 Backend de la plataforma **Indemin**: API REST en **Flask** para usuarios,
 checklists y máquinas, consumida por el frontend [`adminweb`](https://github.com/barriagada666-collab/adminweb).
