@@ -1,5 +1,9 @@
 # Backend-Indemin
 
+<p align="center">
+  <img src="assets/logo.svg" alt="Logo de la aplicación" width="110" />
+</p>
+
 [![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&labelColor=1e3a8a&logo=python&logoColor=white)](https://www.python.org) [![Flask](https://img.shields.io/badge/Flask-64748b?style=for-the-badge&labelColor=1e293b&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
 
 Backend de la plataforma **Indemin**: API REST en **Flask** para usuarios,
